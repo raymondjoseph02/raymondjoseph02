@@ -108,70 +108,26 @@ def pill(x, y, label, size=13, pad=14, h=30, fill=None, stroke=None, color=None,
 
 # ---------------------------------------------------------------- header (hero)
 def header():
-    W, H = 1280, 560
-    words = ["TypeScript", "JavaScript", "React", "Next.js"]
-    step = 2.6
-    total = step * len(words)
-    # each word: rolls up in, holds, rolls up out (same feel as the site's GSAP swap)
-    a = 0.55 / total * 100
-    hold = step / total * 100
-    css = f"""
-@keyframes roll{{0%{{transform:translateY(190px)}}{a:.2f}%{{transform:translateY(0)}}{hold:.2f}%{{transform:translateY(0)}}{hold + a:.2f}%{{transform:translateY(-190px)}}100%{{transform:translateY(-190px)}}}}
-.w{{transform:translateY(190px);animation:roll {total}s cubic-bezier(.76,0,.24,1) infinite both;}}
-@keyframes drift{{to{{transform:rotate(-24deg) translateX(24px);opacity:.6}}}}
-.beam{{transform-box:fill-box;transform-origin:top;transform:rotate(-28deg);animation:drift 9s ease-in-out infinite alternate;}}
-@media (prefers-reduced-motion:reduce){{.w,.beam{{animation:none}}.w0{{transform:none}}}}
-"""
-    word_els = "".join(
-        f'<text class="sans w w{i}" style="animation-delay:{i*step}s" x="40" y="{H-34}" font-size="176" '
-        f'font-weight="500" letter-spacing="-7" fill="{C["fg"]}">{w}</text>'
-        for i, w in enumerate(words)
-    )
+    W, H = 1280, 392
     body = f"""
-<defs>
-  <clipPath id="card"><rect width="{W}" height="{H}" rx="28"/></clipPath>
-  <clipPath id="wordbox"><rect x="0" y="{H-196}" width="{W}" height="196"/></clipPath>
-  <linearGradient id="fade" x1="0" x2="1" y1="0" y2="0">
-    <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".18" stop-color="#fff" stop-opacity=".25"/><stop offset=".42" stop-color="#fff"/>
-  </linearGradient>
-  <linearGradient id="fadeB" x1="0" x2="0" y1="0" y2="1">
-    <stop offset=".55" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity=".35"/>
-  </linearGradient>
-  <mask id="photoMask"><rect x="470" width="{W-470}" height="{H}" fill="url(#fade)"/></mask>
-  <filter id="gray"><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncR type="linear" slope=".82"/><feFuncG type="linear" slope=".82"/><feFuncB type="linear" slope=".82"/></feComponentTransfer></filter>
-  <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
-  <linearGradient id="beamG" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".07"/><stop offset=".85" stop-color="#fff" stop-opacity="0"/></linearGradient>
-</defs>
-<g clip-path="url(#card)">
-  <rect width="{W}" height="{H}" fill="{C['page']}"/>
-  <g filter="url(#blur)">
-    <rect class="beam" x="260" y="-120" width="70" height="760" fill="url(#beamG)"/>
-    <rect class="beam" x="420" y="-120" width="40" height="760" fill="url(#beamG)" style="animation-delay:-3s"/>
-    <rect class="beam" x="560" y="-120" width="90" height="760" fill="url(#beamG)" style="animation-delay:-6s"/>
-  </g>
-  <image href="data:image/jpeg;base64,{b64('hero.jpg')}" x="470" y="-60" width="810" height="1080"
-    preserveAspectRatio="xMidYMin slice" filter="url(#gray)" mask="url(#photoMask)"/>
+<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="27.5" fill="{C['page']}" stroke="{C['line']}"/>
 
-  <text x="44" y="98" class="sig" font-size="78" fill="{C['fg']}">Ray</text>
-  <text x="46" y="140" class="sans" font-size="19" fill="{C['fg2']}">Lagos :: Nigeria</text>
+<text x="44" y="98" class="sig" font-size="78" fill="{C['fg']}">Ray</text>
+<text x="46" y="140" class="sans" font-size="19" fill="{C['fg2']}">Lagos :: Nigeria</text>
 
-  <text x="44" y="214" class="sans" font-size="46" font-weight="500" letter-spacing="-1.4" fill="{C['fg']}">Frontend developer crafting</text>
-  <text x="44" y="266" class="sans" font-size="46" font-weight="500" letter-spacing="-1.4" fill="{C['fg2']}">interfaces people remember.</text>
+<text x="44" y="214" class="sans" font-size="46" font-weight="500" letter-spacing="-1.4" fill="{C['fg']}">Frontend developer crafting</text>
+<text x="44" y="266" class="sans" font-size="46" font-weight="500" letter-spacing="-1.4" fill="{C['fg2']}">interfaces people remember.</text>
 
-  <g transform="translate(44 290) scale(1.25)">
-    <rect width="248" height="46" rx="23" fill="{C['raised']}" fill-opacity=".85" stroke="{C['line2']}"/>
-    <circle cx="23" cy="23" r="13" fill="{C['inverse']}"/>
-    <text x="23" y="27.5" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="{C['ink']}">W.</text>
-    <text x="46" y="20" class="sans" font-size="13" font-weight="500" fill="{C['fg']}">Awwwards Honors</text>
-    <text x="46" y="35" class="sans" font-size="11" fill="{C['fg3']}">for the Kore portfolio</text>
-    <path d="M226 17l6 6-6 6" fill="none" stroke="{C['fg2']}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
-
-  <g clip-path="url(#wordbox)">{word_els}</g>
+<g transform="translate(44 290) scale(1.25)">
+  <rect width="248" height="46" rx="23" fill="{C['raised']}" fill-opacity=".85" stroke="{C['line2']}"/>
+  <circle cx="23" cy="23" r="13" fill="{C['inverse']}"/>
+  <text x="23" y="27.5" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="{C['ink']}">W.</text>
+  <text x="46" y="20" class="sans" font-size="13" font-weight="500" fill="{C['fg']}">Awwwards Honors</text>
+  <text x="46" y="35" class="sans" font-size="11" fill="{C['fg3']}">for the Kore portfolio</text>
+  <path d="M226 17l6 6-6 6" fill="none" stroke="{C['fg2']}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="27.5" fill="none" stroke="{C['line']}"/>
 """
-    return svg(W, H, body, fonts=("sans", "script"), css=css, title="Raymond Joseph, frontend developer crafting interfaces people remember")
+    return svg(W, H, body, fonts=("sans", "script"), title="Raymond Joseph, frontend developer crafting interfaces people remember")
 
 
 # ---------------------------------------------------------------- proof strip
