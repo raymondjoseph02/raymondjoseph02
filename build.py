@@ -16,7 +16,7 @@ SRC = ROOT / "src"
 OUT = ROOT / "assets"
 OUT.mkdir(exist_ok=True)
 
-SITE = "https://ray-gamma-six.vercel.app"
+SITE = "https://raymondjoseph.vercel.app"
 
 # Dark tokens from portfolio/app/globals.css
 C = {
