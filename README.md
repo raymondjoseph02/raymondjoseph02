@@ -9,7 +9,7 @@ I'm a Full Stack Engineer at **Techscribe Nexus Dynamics** and a Web Developer w
 <p>
   <a href="mailto:officialraydev@gmail.com"><img src="./assets/btn-talk.svg" height="40" alt="Let's talk" /></a>
   <a href="https://raymondjoseph.vercel.app"><img src="./assets/btn-portfolio.svg" height="40" alt="Portfolio" /></a>
-  <a href="https://ray-gamma-six.vercel.app/resume.pdf"><img src="./assets/btn-resume.svg" height="40" alt="Download resume" /></a>
+  <a href="https://raymondjoseph.vercel.app/resume.pdf"><img src="./assets/btn-resume.svg" height="40" alt="Download resume" /></a>
   <a href="https://www.linkedin.com/in/raydev02"><img src="./assets/btn-linkedin.svg" height="40" alt="LinkedIn" /></a>
 </p>
 <img src="./assets/proof.svg" width="100%" alt="Awwwards Honors for the Kore portfolio frontend. 120 students on a school portal I built full stack. PRD to launch, leading the frontend on Scribe-net." />
