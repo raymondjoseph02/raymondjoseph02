@@ -8,7 +8,7 @@ I'm a Full Stack Engineer at **Techscribe Nexus Dynamics** and a Web Developer w
 
 <p>
   <a href="mailto:officialraydev@gmail.com"><img src="./assets/btn-talk.svg" height="40" alt="Let's talk" /></a>
-  <a href="https://ray-gamma-six.vercel.app"><img src="./assets/btn-portfolio.svg" height="40" alt="Portfolio" /></a>
+  <a href="https://raymondjoseph.vercel.app"><img src="./assets/btn-portfolio.svg" height="40" alt="Portfolio" /></a>
   <a href="https://ray-gamma-six.vercel.app/resume.pdf"><img src="./assets/btn-resume.svg" height="40" alt="Download resume" /></a>
   <a href="https://www.linkedin.com/in/raydev02"><img src="./assets/btn-linkedin.svg" height="40" alt="LinkedIn" /></a>
 </p>
@@ -18,13 +18,13 @@ I'm a Full Stack Engineer at **Techscribe Nexus Dynamics** and a Web Developer w
 
 <img src="./assets/label-work.svg" width="100%" alt="Selected work (03)" />
 
-<a href="https://ray-gamma-six.vercel.app/work/kore">
+<a href="https://raymondjoseph.vercel.app/work/kore">
   <img src="./assets/work-kore.svg" width="100%" alt="01 Kore. Award-winning portfolio for a UGC creator. The hero works like a phone camera, with stacked photo layers for an instant snap. Awwwards Honors." />
 </a>
-<a href="https://ray-gamma-six.vercel.app/work/scribe-net">
+<a href="https://raymondjoseph.vercel.app/work/scribe-net">
   <img src="./assets/work-scribe-net.svg" width="100%" alt="02 Scribe-net. Affordable data plans for areas of Nigeria without stable internet. I led the frontend from PRD to launch." />
 </a>
-<a href="https://ray-gamma-six.vercel.app/work/fountain-i-academy">
+<a href="https://raymondjoseph.vercel.app/work/fountain-i-academy">
   <img src="./assets/work-fountain-i.svg" width="100%" alt="03 Fountain-i Academy. A school portal that replaced paper records and hand-calculated results. Live with 120 students and 64 parents." />
 </a>
 
