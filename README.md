@@ -1,9 +1,8 @@
 
 
 
-<h1>
-  I'm a Full Stack Engineer at **Techscribe Nexus Dynamics** and a Web Developer with **PLNTR**, where my work on the Kore portfolio earned an **Awwwards Honors**. I build fast, polished web products with Next.js, TypeScript and GSAP, and go full stack when the product needs it.
-</h1>
+I'm a Full Stack Engineer at **Techscribe Nexus Dynamics** and a Web Developer with **PLNTR**, where my work on the Kore portfolio earned an **Awwwards Honors**. I build fast, polished web products with Next.js, TypeScript and GSAP, and go full stack when the product needs it.
+
 
 
 <p>
