@@ -1,5 +1,6 @@
 
 
+<img src="./assets/header.svg" width="100%" alt="Ray, Lagos, Nigeria. I'm a Full Stack Engineer at Techscribe Nexus Dynamics and a Web Developer with PLNTR, where my work on the Kore portfolio earned an Awwwards Honors. I build fast, polished web products with Next.js, TypeScript and GSAP, and go full stack when the product needs it." />
 
 I'm a Full Stack Engineer at **Techscribe Nexus Dynamics** and a Web Developer with **PLNTR**, where my work on the Kore portfolio earned an **Awwwards Honors**. I build fast, polished web products with Next.js, TypeScript and GSAP, and go full stack when the product needs it.
 
